@@ -37,6 +37,12 @@ narrow down the root cause:
 2. Run `npm run repro`
 3. Observe the test now pass.
 
+### Remove `"type": "module"`
+0. Reset the state with `git checkout .`
+1. Delete `"type": "module",` in `package.json`
+2. Run `npm run repro`
+3. Observe the test now pass.
+
 ### Import from non-`node_modules`
 0. Reset the state with `git checkout .`
 1. Change `wobawoba` to `../wobawoba` in `src/woba.test.ts`
