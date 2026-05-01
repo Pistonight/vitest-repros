@@ -1,8 +1,3 @@
 # vitest issue repro
 
-Steps to repro
-```
-npm i
-npm run repro
-```
-
+This is for submitting issues to vitest. See branches for active issues
