@@ -1,0 +1,12 @@
+{
+  "name": "vite-playground",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+        "repro": "rm -rf node_modules/wobawoba && cp -R wobawoba node_modules && vitest run"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.5"
+  }
+}
