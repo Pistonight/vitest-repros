@@ -26,25 +26,5 @@
        Start at  20:28:10
        Duration  105ms (transform 13ms, setup 0ms, import 0ms, tests 0ms, environment 0ms)
     ```
-## Sympotoms
-Here are what I found would make it work which should be useful to
-narrow down the root cause:
-
-
-### Add `.js` extension
-0. Reset the state with `git checkout .`
-1. Edit `wobawoba/a.js` and change `./b` to `./b.js`
-2. Run `npm run repro`
-3. Observe the test now pass.
-
-### Remove `"type": "module"`
-0. Reset the state with `git checkout .`
-1. Delete `"type": "module",` in `package.json`
-2. Run `npm run repro`
-3. Observe the test now pass.
-
-### Import from non-`node_modules`
-0. Reset the state with `git checkout .`
-1. Change `wobawoba` to `../wobawoba` in `src/woba.test.ts`
-2. Run `npm run repro`
-3. Observe the test now pass.
+4. Remove `"type": "module"` from `wobawoba/package.json`
+5. `npm run repro`, now it should pass.
